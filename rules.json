@@ -1,0 +1,8 @@
+{
+  "Gambar": [".jpg", ".jpeg", ".png", ".gif", ".svg", ".webp"],
+  "Dokumen": [".pdf", ".doc", ".docx", ".xls", ".xlsx", ".ppt", ".pptx", ".txt", ".md"],
+  "Video": [".mp4", ".mkv", ".avi", ".mov"],
+  "Audio": [".mp3", ".wav", ".flac", ".aac"],
+  "Arsip": [".zip", ".rar", ".7z", ".tar", ".gz"],
+  "Aplikasi": [".exe", ".msi", ".bat", ".sh"]
+}

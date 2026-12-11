@@ -32,8 +32,8 @@ Membangun **TidyCLI** (`tidy`), aplikasi berbasis *Command Line Interface* (CLI)
 | Tahap | Fase SDLC | Target Luaran (*Deliverable*) | Status |
 | :--- | :--- | :--- | :--- |
 | **Tahap 1** | Planning & Requirement | `README.MD`, `docs/01-planning.md`, `docs/02-requirement.md` | ✅ Selesai |
-| **Tahap 2** | System Design | `docs/03-design.md` (Use Case, Flowchart `run` & `undo`, Arsitektur Modul, Skema JSON) | ⏳ Berikutnya |
-| **Tahap 3** | Implementation | Kode sumber modular di `src/tidy/` (`cli.py`, `scanner.py`, `rules.py`, `organizer.py`, `history.py`) | ⏳ Belum dimulai |
+| **Tahap 2** | System Design | `docs/03-design.md` (Use Case, Flowchart `run` & `undo`, Arsitektur Modul, Skema JSON) | ✅ Selesai |
+| **Tahap 3** | Implementation | Kode sumber modular di `src/tidy/` (`cli.py`, `scanner.py`, `rules.py`, `organizer.py`, `history.py`) | 🔄 Berjalan |
 | **Tahap 4** | Testing | Pengujian otomatis dengan `pytest` (`tests/`) dan dokumentasi `docs/04-testing.md` | ⏳ Belum dimulai |
 | **Tahap 5** | Deployment & Maintenance | Packaging `pyproject.toml` (`pip install .`), rilis `v1.0.0`, `docs/05-deployment.md`, `docs/06-maintenance.md` | ⏳ Belum dimulai |
 
