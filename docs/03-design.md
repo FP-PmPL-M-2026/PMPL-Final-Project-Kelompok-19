@@ -27,6 +27,16 @@ flowchart LR
     User --- UC5
 ```
 
+### Spesifikasi Use Case
+
+| ID | Nama Use Case | Aktor | Precondition | Alur Utama (*Main Flow*) | Alur Alternatif / Error | Postcondition |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **UC-01** | Scan Folder (`tidy scan <folder>`) | Pengguna | Folder target tersedia | 1. Pengguna menjalankan `tidy scan <folder>`.<br>2. Sistem memindai file level utama dan mencocokkan ekstensi dengan `rules.json`.<br>3. Sistem menampilkan daftar rencana pemindahan tanpa mengubah file. | Jika folder tidak valid, tampilkan error (`exit code 1`). Jika kosong, tampilkan pesan folder kosong. | Tidak ada file yang berpindah dan folder tetap utuh. |
+| **UC-02** | Rapikan Folder (`tidy run <folder>`) | Pengguna | Folder target tersedia | 1. Pengguna menjalankan `tidy run <folder>`.<br>2. Sistem membuat subfolder kategori bila belum ada.<br>3. Sistem memindahkan file (menyesuaikan nama jika duplikat) dan mencatat sesi ke `history.json`. | Jika file terkunci (`OSError`), tampilkan peringatan dan lanjutkan memproses file lain. | File tersusun di subfolder kategori dan sesi tercatat di `history.json`. |
+| **UC-03** | Undo Operasi Terakhir (`tidy undo`) | Pengguna | `history.json` berisi minimal 1 sesi | 1. Pengguna menjalankan `tidy undo`.<br>2. Sistem membaca sesi terakhir.<br>3. Sistem mengembalikan file ke path asal, menghapus subfolder kosong, lalu menghapus sesi dari `history.json`. | Jika riwayat kosong/rusak, tampilkan info tidak ada riwayat. Jika sebagian file hilang, catat peringatan dan lanjutkan file lain. | File kembali ke lokasi asal sebelum `run` terakhir. |
+| **UC-04** | Lihat History Log (`tidy history`) | Pengguna | Terminal aktif | 1. Pengguna menjalankan `tidy history`.<br>2. Sistem membaca `history.json` dan menampilkan daftar sesi (`session_id`, waktu, folder target, jumlah file). | Jika belum ada riwayat atau file rusak, tampilkan pesan belum ada riwayat eksekusi. | Pengguna melihat ringkasan riwayat pemindahan. |
+| **UC-05** | Kelola Rules JSON (`tidy rules`) | Pengguna | Terminal aktif | 1. `tidy rules` menampilkan seluruh kategori & ekstensi aktif.<br>2. `tidy rules --add <KATEGORI> <EKSTENSI>` menambahkan ekstensi baru ke `rules.json`. | Jika `rules.json` rusak/hilang saat dibaca, sistem fallback ke aturan default dengan pesan peringatan. | Aturan baru tersimpan permanen di `rules.json`. |
+
 ---
 
 ## 2. Flowchart Alur Kerja Sistem
