@@ -5,7 +5,7 @@
 | No. | Requirements      | Description                                                                                     | Status      |
 | --- | ----------------- | ----------------------------------------------------------------------------------------------- | ----------- |
 | 1   | Python CLI        | Aplikasi berbasis Command Line Interface (CLI) yang dijalankan lewat terminal dengan Python     | Done        |
-| 2   | Penerapan SDLC    | Pengerjaan mengikuti fase planning, design, implementation, testing, deployment, dan maintenance | In Progress |
+| 2   | Penerapan SDLC    | Pengerjaan mengikuti fase planning, design, implementation, testing, deployment, dan maintenance | Done        |
 | 3   | Progres di GitHub | Perkembangan proyek dicatat melalui commit bertahap dan dokumentasi di GitHub                   | Done        |
 | 4   | JSON Data Storage | Riwayat operasi dan aturan kategori disimpan dalam file JSON                                    | Done        |
 | 5   | Input Validation  | Mengecek validitas path folder dan perintah yang dimasukkan user                                | Done        |

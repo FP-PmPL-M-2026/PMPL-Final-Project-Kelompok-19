@@ -23,7 +23,7 @@ Sebelum melakukan instalasi aplikasi, pastikan perangkat memenuhi spesifikasi be
 Buka terminal (PowerShell / CMD / Bash), lalu salin repositori proyek ke direktori lokal:
 
 ```bash
-git clone [https://github.com/FP-PmPL-M-2026/PMPL-Final-Project-Kelompok-19.git](https://github.com/FP-PmPL-M-2026/PMPL-Final-Project-Kelompok-19.git)
+git clone https://github.com/FP-PmPL-M-2026/PMPL-Final-Project-Kelompok-19.git
 cd PMPL-Final-Project-Kelompok-19
 ```
 
